@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+
+# Environment files
+.env
+.env.*
+backend/.env
+frontend/.env
+.env.local
+.envrc
+
+# Node
+node_modules/
+dist/
+build/
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Credentials and keys
+*.pem
+*.key
+credentials.json
+service_account.json
+google-credentials.json
+
+# Logs
+logs/
+*.log
+
+digest.txt
+idea.pdf
