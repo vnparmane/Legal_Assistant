@@ -10,6 +10,9 @@ env/
 # Environment files
 .env
 .env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
 backend/.env
 frontend/.env
 .env.local
@@ -40,3 +43,4 @@ logs/
 
 digest.txt
 idea.pdf
+idea1.pdf
